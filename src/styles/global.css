@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Styles globaux personnalisés */
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold;
+  }
+  
+  h1 {
+    @apply text-4xl md:text-5xl;
+  }
+  
+  h2 {
+    @apply text-3xl md:text-4xl;
+  }
+  
+  h3 {
+    @apply text-2xl md:text-3xl;
+  }
+}
+
+/* Styles pour le contenu WordPress */
+@layer components {
+  .wp-content {
+    @apply prose prose-lg max-w-none;
+  }
+  
+  .wp-content p {
+    @apply mb-4;
+  }
+  
+  .wp-content img {
+    @apply rounded-lg shadow-md my-6;
+  }
+  
+  .wp-content a {
+    @apply text-primary-600 hover:text-primary-700 underline;
+  }
+  
+  .wp-content ul, .wp-content ol {
+    @apply ml-6 mb-4;
+  }
+  
+  .wp-content li {
+    @apply mb-2;
+  }
+  
+  .wp-content blockquote {
+    @apply border-l-4 border-primary-500 pl-4 italic my-6;
+  }
+  
+  .wp-content h2 {
+    @apply text-3xl font-bold mt-8 mb-4;
+  }
+  
+  .wp-content h3 {
+    @apply text-2xl font-bold mt-6 mb-3;
+  }
+}
